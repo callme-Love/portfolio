@@ -1,0 +1,230 @@
+/* Style général */
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    scroll-behavior: smooth;
+    background-color: #e0e6ea;
+    color: #333;
+  }
+  
+  /* En-tête */
+  header {
+    position: fixed;
+    width: 100%;
+    top: 0;
+    background-color: #1e1e2f;
+    color: white;
+    padding: 15px 0;
+    text-align: center;
+    z-index: 1000;
+  }
+  
+  header h1 {
+    margin: 0;
+  }
+  
+  nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 0;
+    margin-top: 10px;
+  }
+  
+  nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  
+  nav a:hover {
+    text-decoration: underline;
+  }
+  
+  /* Sections */
+  .section {
+    padding: 100px 20px;
+    margin-top: 80px;
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+    background: rgb(241, 197, 229);
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  }
+  
+  /* Photo profil */
+  .photo-profil {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    margin-top: 15px;
+  }
+
+  /* Section Accueil : texte à gauche, image à droite */
+.accueil-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+/* Texte de la section accueil */
+.accueil-container .texte {
+  flex: 1;
+  min-width: 250px;
+  text-align: left;
+}
+
+/* Image de la section accueil */
+.accueil-container .image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.accueil-container .image img {
+  width: 300px;
+  height: auto;
+  border-radius: 50%;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* Bouton */
+.btn {
+  display: inline-block;
+  margin-top: 15px;
+  background: #1e1e2f;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.btn:hover {
+  background: #333;
+}
+
+/* Version mobile */
+@media (max-width: 768px) {
+  .accueil-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .accueil-container .image img {
+    width: 80%;
+    margin-top: 20px;
+  }
+}
+
+
+  /* Section À propos : texte à gauche, image à droite */
+.apropos-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  flex-wrap: wrap; /* pour s’adapter sur petits écrans */
+}
+
+/* Partie texte */
+.apropos-container .texte {
+  flex: 1;
+  min-width: 250px;
+  text-align: left;
+}
+
+/* Partie image */
+.apropos-container .image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.apropos-container .image img {
+  width: 300px;
+  height: auto;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* Adaptation mobile */
+@media (max-width: 768px) {
+  .apropos-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .apropos-container .image img {
+    width: 80%;
+  }
+}
+  
+  /* Liste de compétences */
+  .skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+  }
+  
+  .skills li {
+    background: #1e1e2f;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 8px;
+  }
+  
+  /* Projets */
+  .project {
+    background: #eef;
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 8px;
+    transition: transform 0.3s;
+  }
+  
+  .project:hover {
+    transform: scale(1.03);
+  }
+  
+  /* Formulaire de contact */
+  form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  input, textarea {
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+  }
+  
+  button {
+    background: #1e1e2f;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+  
+  button:hover {
+    background: #333;
+  }
+  
+  /* Pied de page */
+  footer {
+    text-align: center;
+    background-color: #1e1e2f;
+    color: white;
+    padding: 15px 0;
+    margin-top: 30px;
+  }
+  
